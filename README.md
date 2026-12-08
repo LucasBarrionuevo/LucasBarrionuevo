@@ -5,7 +5,7 @@
 </p>
 
 **Software Developer · Data & Automation · Applied AI**
-📍 La Plata, Argentina 🇦🇷 · Founder of **[Ludrok](https://LUDROK_URL)**
+📍 La Plata, Argentina 🇦🇷 · Founder of **[Ludrok](https://LUDROK.com)**
 
 <br clear="left"/>
 
@@ -70,8 +70,8 @@ Systems graduate (*Licenciado en Sistemas*) with hands-on experience in **risk a
 
 ### 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/LINKEDIN_USER)
-[![Ludrok](https://img.shields.io/badge/Ludrok-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://LUDROK_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/)
+[![Ludrok](https://img.shields.io/badge/Ludrok-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://LUDROK.com)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/aatneucetsidet)
 
 <sub>⚽ Off the keyboard: soccer, e-sports and home-brewed beer 🍺</sub>
