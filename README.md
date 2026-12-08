@@ -1,4 +1,4 @@
-<img align="left" src="https://user-images.githubusercontent.com/85962955/167272263-de896c9c-510f-4ce4-ab85-df698d695e9d.gif" width="150"/>
+<img align="center" src="https://user-images.githubusercontent.com/85962955/167272263-de896c9c-510f-4ce4-ab85-df698d695e9d.gif" width="150"/>
 
 <p align="left">
   <a href="https://git.io/typing-svg">
