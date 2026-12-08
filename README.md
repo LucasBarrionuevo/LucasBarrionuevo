@@ -1,5 +1,3 @@
-<img align="center" src="https://user-images.githubusercontent.com/85962955/167272263-de896c9c-510f-4ce4-ab85-df698d695e9d.gif" width="150"/>
-
 <p align="left">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3500&color=14900C&background=FFF8DA00&vCenter=true&width=480&lines=Hi%2C+I'm+Lucas+Barrionuevo+%F0%9F%92%BB;Software+Developer;Data+%26+Automation;Applied+AI" alt="Typing SVG" />
